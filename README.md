@@ -15,7 +15,7 @@ Reproductor de IPTV gratis para Mac y tele. **No trae canales, películas ni ser
 ## Instalar en la tele
 
 1. Instala la app **Downloader** desde la tienda de la tele.
-2. Ábrela y escribe este código: **(PENDIENTE: el código se crea al publicar)**
+2. Ábrela, escribe esta dirección: **github.com/Vcfhugo/butakino** y pulsa «Descargar para la tele».
 3. Si la tele pide permiso para que Downloader instale apps, acéptalo y pulsa Instalar.
 
 ## Instalar en el Mac
