@@ -1,4 +1,9 @@
-# Butakino
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imagenes/cameo-verde.png">
+  <img src="imagenes/cameo-negro.png" alt="Cameo" width="240">
+</picture>
+
+# Cameo
 
 Reproductor de IPTV gratis para Mac y tele. **No trae canales, películas ni series:** tú pones tu propia lista, la que te dio tu proveedor.
 
