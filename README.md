@@ -31,10 +31,7 @@ Reproductor de IPTV gratis para Mac y tele. **No trae canales, películas ni ser
 
 ## Empezar
 
-1. Pon tu lista: los datos de tu proveedor. Se guardan en tu aparato.
-2. Para tener todos los carteles, las descripciones y las recomendaciones, pon una clave gratis de TMDB: crea una cuenta en [themoviedb.org](https://www.themoviedb.org/signup), pídela en [Ajustes > API](https://www.themoviedb.org/settings/api) y pégala en los ajustes de la app.
-
-Sin esa clave la app funciona igual, con los carteles que mande tu proveedor.
+Pon tu lista: los datos de tu proveedor. Se guardan en tu aparato. Los carteles, las descripciones y las recomendaciones funcionan sin configurar nada.
 
 **Versiones nuevas:** la app las busca cada vez que la abres, las descarga y te avisa. En el Mac pulsas «Reiniciar ahora»; en la tele, confirmas la instalación con el mando.
 
@@ -44,6 +41,6 @@ Es una versión modificada de [IPVIO Stream](https://github.com/Emrodev/IPVIO-St
 
 Software libre con licencia [GPL-3.0](LICENSE), sin ninguna garantía. El código fuente de cada descarga está en la [misma página de la versión](https://github.com/Vcfhugo/butakino/releases/latest). Las versiones de Mac incluyen VLC 3.0.24, de [VideoLAN](https://www.videolan.org). Componentes de terceros: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-This product uses the TMDB API but is not endorsed or certified by TMDB.
+La información y las imágenes de películas y series vienen de [TMDB](https://www.themoviedb.org). This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 Usa solo listas que tengas derecho a ver.
